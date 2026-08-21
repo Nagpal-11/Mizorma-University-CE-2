@@ -13,14 +13,11 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setTheme] = useState<Theme>(() => {
-    // Check saved theme or system preference
+    // Default to light theme; load saved preference if set by user
     if (typeof window !== 'undefined') {
       const saved = localStorage.getItem('mzu_theme') as Theme;
       if (saved === 'dark' || saved === 'light') {
         return saved;
-      }
-      if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        return 'dark';
       }
     }
     return 'light';

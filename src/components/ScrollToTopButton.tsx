@@ -57,7 +57,7 @@ export const ScrollToTopButton: React.FC = () => {
             onClick={scrollToTop}
             onMouseEnter={() => sound.playHover()}
             title="Scroll back to top"
-            className="group relative w-12 h-12 rounded-full bg-white dark:bg-[#131E32] border border-[#E5E5E5] dark:border-[#1E293B] shadow-lg hover:shadow-xl flex items-center justify-center cursor-pointer transition-transform hover:scale-105 active:scale-95"
+            className="group relative w-12 h-12 rounded-full bg-white dark:bg-[#181818] border border-[#E5E5E5] dark:border-[#27272A] shadow-lg hover:shadow-xl flex items-center justify-center cursor-pointer transition-transform hover:scale-105 active:scale-95"
             aria-label="Scroll to top"
           >
             {/* SVG Circular Progress Ring */}
@@ -68,7 +68,7 @@ export const ScrollToTopButton: React.FC = () => {
                 cy="24"
                 r={radius}
                 fill="none"
-                stroke={isDark ? 'rgba(51, 65, 85, 0.4)' : 'rgba(229, 229, 229, 0.8)'}
+                stroke={isDark ? 'rgba(63, 63, 70, 0.4)' : 'rgba(229, 229, 229, 0.8)'}
                 strokeWidth="2.5"
               />
               {/* Animated Progress ring */}
@@ -77,7 +77,7 @@ export const ScrollToTopButton: React.FC = () => {
                 cy="24"
                 r={radius}
                 fill="none"
-                stroke={isDark ? '#38BDF8' : '#0A2647'}
+                stroke={isDark ? '#FBBF24' : '#0A2647'}
                 strokeWidth="2.5"
                 strokeDasharray={circumference}
                 style={{
@@ -90,7 +90,7 @@ export const ScrollToTopButton: React.FC = () => {
             </svg>
 
             {/* Centered Arrow Icon */}
-            <ArrowUp className="w-4 h-4 text-[#0A2647] dark:text-[#38BDF8] group-hover:-translate-y-0.5 transition-transform duration-200" />
+            <ArrowUp className="w-4 h-4 text-[#0A2647] dark:text-amber-400 group-hover:-translate-y-0.5 transition-transform duration-200" />
           </button>
         </motion.div>
       )}

@@ -47,19 +47,19 @@ export const ProjectsView: React.FC = () => {
   return (
     <div id="projects-view" className="py-4 sm:py-6">
       {/* Header */}
-      <div className="border-b border-[#E5E5E5] dark:border-[#1E293B] pb-8 mb-8">
+      <div className="border-b border-[#E5E5E5] dark:border-[#27272A] pb-8 mb-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2 mb-2">
-              <span className="w-2 h-2 rounded-full bg-[#0A2647] dark:bg-[#38BDF8]" />
-              <span className="text-[10px] font-mono text-[#0A2647] dark:text-[#38BDF8] font-semibold uppercase tracking-[0.2em]">
+              <span className="w-2 h-2 rounded-full bg-[#0A2647] dark:bg-amber-400" />
+              <span className="text-[10px] font-mono text-[#0A2647] dark:text-amber-400 font-semibold uppercase tracking-[0.2em]">
                 Student Engineering &amp; Capstone Portfolio
               </span>
             </div>
-            <h1 className="font-serif italic text-3xl sm:text-5xl font-bold text-[#0A2647] dark:text-[#F8FAFC] tracking-tight">
+            <h1 className="font-serif italic text-3xl sm:text-5xl font-bold text-[#0A2647] dark:text-[#FAFAFA] tracking-tight">
               Innovations &amp; Engineering Projects
             </h1>
-            <p className="text-xs sm:text-sm text-[#4A5568] dark:text-[#94A3B8] mt-2 max-w-3xl leading-relaxed font-sans">
+            <p className="text-xs sm:text-sm text-[#4A5568] dark:text-[#A1A1AA] mt-2 max-w-3xl leading-relaxed font-sans">
               Showcasing production-ready systems, AI models, high-performance distributed engines, and Northeast regional technologies built by MZU Computer Engineering undergraduates and researchers.
             </p>
           </div>
@@ -79,8 +79,8 @@ export const ProjectsView: React.FC = () => {
                 }}
                 className={`px-3.5 py-1.5 rounded-full transition-all cursor-pointer whitespace-nowrap text-xs uppercase tracking-wider font-semibold ${
                   selectedCategory === cat
-                    ? 'bg-[#0A2647] dark:bg-[#38BDF8] text-white dark:text-[#0B1120] shadow-xs'
-                    : 'bg-white dark:bg-[#131E32] text-[#555] dark:text-[#94A3B8] hover:text-[#1A1A1A] dark:hover:text-white hover:bg-[#F1F3F5] dark:hover:bg-[#1E293B] border border-[#E5E5E5] dark:border-[#1E293B]'
+                    ? 'bg-[#0A2647] dark:bg-white text-white dark:text-black shadow-xs'
+                    : 'bg-white dark:bg-[#181818] text-[#555] dark:text-[#A1A1AA] hover:text-[#1A1A1A] dark:hover:text-white hover:bg-[#F1F3F5] dark:hover:bg-[#27272A] border border-[#E5E5E5] dark:border-[#27272A]'
                 }`}
               >
                 {cat}
@@ -90,13 +90,13 @@ export const ProjectsView: React.FC = () => {
 
           {/* Search Input */}
           <div className="relative w-full sm:w-72">
-            <Search className="w-4 h-4 text-[#777] dark:text-[#94A3B8] absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <Search className="w-4 h-4 text-[#777] dark:text-[#A1A1AA] absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               placeholder="Search by title, stack (Rust, PyTorch)..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-10 pr-4 py-2 rounded-full bg-white dark:bg-[#131E32] border border-[#E5E5E5] dark:border-[#1E293B] text-xs text-[#1A1A1A] dark:text-[#F8FAFC] placeholder:text-[#888] dark:placeholder:text-[#64748B] focus:outline-none focus:border-[#0A2647] dark:focus:border-[#38BDF8] transition-colors shadow-xs"
+              className="w-full pl-10 pr-4 py-2 rounded-full bg-white dark:bg-[#181818] border border-[#E5E5E5] dark:border-[#27272A] text-xs text-[#1A1A1A] dark:text-[#FAFAFA] placeholder:text-[#888] dark:placeholder:text-[#71717A] focus:outline-none focus:border-[#0A2647] dark:focus:border-amber-400 transition-colors shadow-xs"
             />
           </div>
         </div>
@@ -116,10 +116,10 @@ export const ProjectsView: React.FC = () => {
               sound.playClick();
               setActiveProjectModal(project);
             }}
-            className="card-pop group rounded-2xl bg-white dark:bg-[#131E32] border border-[#E5E5E5] dark:border-[#1E293B] hover:border-[#0A2647]/60 dark:hover:border-[#38BDF8]/60 flex flex-col justify-between overflow-hidden shadow-xs cursor-pointer"
+            className="card-pop group rounded-2xl bg-white dark:bg-[#181818] border border-[#E5E5E5] dark:border-[#27272A] hover:border-[#0A2647]/60 dark:hover:border-amber-400/60 flex flex-col justify-between overflow-hidden shadow-xs cursor-pointer"
           >
             {/* Project Image & Badge */}
-            <div className="relative h-48 w-full overflow-hidden bg-[#F1F3F5] dark:bg-[#0B1120] border-b border-[#E5E5E5] dark:border-[#1E293B]">
+            <div className="relative h-48 w-full overflow-hidden bg-[#F1F3F5] dark:bg-[#121212] border-b border-[#E5E5E5] dark:border-[#27272A]">
               <img
                 src={project.image}
                 alt={project.title}
@@ -128,18 +128,18 @@ export const ProjectsView: React.FC = () => {
               />
 
               <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
-                <span className="px-2.5 py-0.5 rounded-full bg-white/95 dark:bg-[#0B1120]/90 backdrop-blur-md border border-[#E5E5E5] dark:border-[#334155] text-[10px] font-mono font-semibold text-[#0A2647] dark:text-[#38BDF8] shadow-xs">
+                <span className="px-2.5 py-0.5 rounded-full bg-white/95 dark:bg-[#181818]/90 backdrop-blur-md border border-[#E5E5E5] dark:border-[#27272A] text-[10px] font-mono font-semibold text-[#0A2647] dark:text-amber-400 shadow-xs">
                   {project.category}
                 </span>
                 {project.award && (
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#0A2647] dark:bg-[#38BDF8] text-white dark:text-[#0B1120] text-[10px] font-mono font-bold flex items-center gap-1 shadow-xs">
-                    <Award className="w-3 h-3 text-amber-300 dark:text-amber-900" />
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#0A2647] dark:bg-amber-400 text-white dark:text-black text-[10px] font-mono font-bold flex items-center gap-1 shadow-xs">
+                    <Award className="w-3 h-3 text-amber-300 dark:text-black" />
                     Award Winner
                   </span>
                 )}
               </div>
 
-              <div className="absolute bottom-3 right-3 text-xs font-mono text-[#1A1A1A] dark:text-[#F8FAFC] bg-white/95 dark:bg-[#0B1120]/90 backdrop-blur-xs px-2.5 py-0.5 rounded-full border border-[#E5E5E5] dark:border-[#334155] font-semibold shadow-2xs">
+              <div className="absolute bottom-3 right-3 text-xs font-mono text-[#1A1A1A] dark:text-[#FAFAFA] bg-white/95 dark:bg-[#181818]/90 backdrop-blur-xs px-2.5 py-0.5 rounded-full border border-[#E5E5E5] dark:border-[#27272A] font-semibold shadow-2xs">
                 {project.year}
               </div>
             </div>
@@ -147,21 +147,21 @@ export const ProjectsView: React.FC = () => {
             {/* Project Body */}
             <div className="p-5 flex-1 flex flex-col justify-between">
               <div>
-                <h3 className="font-serif italic font-bold text-lg text-[#1A1A1A] dark:text-[#F8FAFC] group-hover:text-[#0A2647] dark:group-hover:text-[#38BDF8] transition-colors line-clamp-2 leading-snug">
+                <h3 className="font-serif italic font-bold text-lg text-[#1A1A1A] dark:text-[#FAFAFA] group-hover:text-[#0A2647] dark:group-hover:text-amber-400 transition-colors line-clamp-2 leading-snug">
                   {project.title}
                 </h3>
 
-                <p className="text-xs text-[#555] dark:text-[#94A3B8] mt-2 line-clamp-3 leading-relaxed font-sans">
+                <p className="text-xs text-[#555] dark:text-[#A1A1AA] mt-2 line-clamp-3 leading-relaxed font-sans">
                   {project.abstract}
                 </p>
 
                 {/* Metrics Pill Grid */}
                 {project.metrics && (
-                  <div className="grid grid-cols-3 gap-2 mt-4 pt-3 border-t border-[#E5E5E5] dark:border-[#1E293B]">
+                  <div className="grid grid-cols-3 gap-2 mt-4 pt-3 border-t border-[#E5E5E5] dark:border-[#27272A]">
                     {project.metrics.map((m, mi) => (
-                      <div key={mi} className="text-center p-1.5 rounded-lg bg-[#F8F9FA] dark:bg-[#0B1120] border border-[#E5E5E5] dark:border-[#334155]">
-                        <div className="text-[9px] font-mono text-[#666] dark:text-[#94A3B8] uppercase">{m.label}</div>
-                        <div className="text-xs font-serif font-bold text-[#0A2647] dark:text-[#38BDF8] mt-0.5">{m.value}</div>
+                      <div key={mi} className="text-center p-1.5 rounded-lg bg-[#F8F9FA] dark:bg-[#121212] border border-[#E5E5E5] dark:border-[#27272A]">
+                        <div className="text-[9px] font-mono text-[#666] dark:text-[#A1A1AA] uppercase">{m.label}</div>
+                        <div className="text-xs font-serif font-bold text-[#0A2647] dark:text-amber-400 mt-0.5">{m.value}</div>
                       </div>
                     ))}
                   </div>
@@ -174,26 +174,26 @@ export const ProjectsView: React.FC = () => {
                   {project.techStack.slice(0, 4).map((tech, ti) => (
                     <span
                       key={ti}
-                      className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-[#F8F9FA] dark:bg-[#0B1120] border border-[#E5E5E5] dark:border-[#334155] text-[#333] dark:text-[#CBD5E1]"
+                      className="text-[10px] font-mono px-2 py-0.5 rounded-md bg-[#F8F9FA] dark:bg-[#121212] border border-[#E5E5E5] dark:border-[#27272A] text-[#333] dark:text-[#D4D4D8]"
                     >
                       {tech}
                     </span>
                   ))}
                   {project.techStack.length > 4 && (
-                    <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-md bg-[#F8F9FA] dark:bg-[#0B1120] text-[#666] dark:text-[#94A3B8] border border-[#E5E5E5] dark:border-[#334155]">
+                    <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-md bg-[#F8F9FA] dark:bg-[#121212] text-[#666] dark:text-[#A1A1AA] border border-[#E5E5E5] dark:border-[#27272A]">
                       +{project.techStack.length - 4}
                     </span>
                   )}
                 </div>
 
                 {/* Actions */}
-                <div className="pt-3 border-t border-[#E5E5E5] dark:border-[#1E293B] flex items-center justify-between">
-                  <div className="text-[11px] font-mono text-[#666] dark:text-[#94A3B8] flex items-center gap-1">
-                    <Users className="w-3 h-3 text-[#888] dark:text-[#64748B]" />
+                <div className="pt-3 border-t border-[#E5E5E5] dark:border-[#27272A] flex items-center justify-between">
+                  <div className="text-[11px] font-mono text-[#666] dark:text-[#A1A1AA] flex items-center gap-1">
+                    <Users className="w-3 h-3 text-[#888] dark:text-[#71717A]" />
                     <span>{project.team.length} Contributors</span>
                   </div>
 
-                  <div className="flex items-center gap-1 text-xs font-bold text-[#0A2647] dark:text-[#38BDF8] group-hover:underline transition-colors font-mono">
+                  <div className="flex items-center gap-1 text-xs font-bold text-[#0A2647] dark:text-amber-400 group-hover:underline transition-colors font-mono">
                     <span>Inspect Specs</span>
                     <ChevronRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </div>
@@ -205,7 +205,7 @@ export const ProjectsView: React.FC = () => {
       </div>
 
       {filteredProjects.length === 0 && (
-        <div className="text-center py-16 text-[#666] dark:text-[#94A3B8] font-mono text-xs">
+        <div className="text-center py-16 text-[#666] dark:text-[#A1A1AA] font-mono text-xs">
           No projects matched &quot;{searchQuery}&quot; in {selectedCategory}. Try another keyword or reset filters.
         </div>
       )}
@@ -218,31 +218,31 @@ export const ProjectsView: React.FC = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
-              className="bg-white dark:bg-[#131E32] border border-[#E5E5E5] dark:border-[#1E293B] w-full max-w-3xl rounded-xl overflow-hidden shadow-2xl flex flex-col max-h-[88vh] text-[#1A1A1A] dark:text-[#F8FAFC]"
+              className="bg-white dark:bg-[#181818] border border-[#E5E5E5] dark:border-[#27272A] w-full max-w-3xl rounded-xl overflow-hidden shadow-2xl flex flex-col max-h-[88vh] text-[#1A1A1A] dark:text-[#FAFAFA]"
             >
               {/* Modal Header */}
-              <div className="p-6 border-b border-[#E5E5E5] dark:border-[#1E293B] flex items-center justify-between bg-[#F8F9FA] dark:bg-[#0B1120]">
+              <div className="p-6 border-b border-[#E5E5E5] dark:border-[#27272A] flex items-center justify-between bg-[#F8F9FA] dark:bg-[#121212]">
                 <div className="flex items-center gap-2">
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#0A2647]/5 dark:bg-[#38BDF8]/10 text-[#0A2647] dark:text-[#38BDF8] font-mono text-xs font-bold border border-[#0A2647]/20 dark:border-[#38BDF8]/30">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#0A2647]/5 dark:bg-amber-400/10 text-[#0A2647] dark:text-amber-400 font-mono text-xs font-bold border border-[#0A2647]/20 dark:border-amber-400/30">
                     {activeProjectModal.category}
                   </span>
-                  <span className="text-xs font-mono text-[#666] dark:text-[#94A3B8] font-semibold">{activeProjectModal.year}</span>
+                  <span className="text-xs font-mono text-[#666] dark:text-[#A1A1AA] font-semibold">{activeProjectModal.year}</span>
                 </div>
                 <button
                   onClick={() => {
                     sound.playClick();
                     setActiveProjectModal(null);
                   }}
-                  className="p-1.5 rounded-full border border-[#E5E5E5] dark:border-[#334155] text-[#666] dark:text-[#94A3B8] hover:text-[#1A1A1A] dark:hover:text-white hover:bg-white dark:hover:bg-[#1E293B] transition-colors cursor-pointer"
+                  className="p-1.5 rounded-full border border-[#E5E5E5] dark:border-[#27272A] text-[#666] dark:text-[#A1A1AA] hover:text-[#1A1A1A] dark:hover:text-white hover:bg-white dark:hover:bg-[#27272A] transition-colors cursor-pointer"
                 >
                   <X className="w-5 h-5" />
                 </button>
               </div>
 
               {/* Modal Body */}
-              <div className="p-6 sm:p-8 overflow-y-auto space-y-6 text-sm text-[#333] dark:text-[#CBD5E1]">
+              <div className="p-6 sm:p-8 overflow-y-auto space-y-6 text-sm text-[#333] dark:text-[#D4D4D8]">
                 <div>
-                  <h2 className="text-2xl sm:text-3xl font-serif italic font-bold text-[#1A1A1A] dark:text-[#F8FAFC]">
+                  <h2 className="text-2xl sm:text-3xl font-serif italic font-bold text-[#1A1A1A] dark:text-[#FAFAFA]">
                     {activeProjectModal.title}
                   </h2>
                   {activeProjectModal.award && (
@@ -253,23 +253,23 @@ export const ProjectsView: React.FC = () => {
                   )}
                 </div>
 
-                <div className="p-4 rounded-lg bg-[#F8F9FA] dark:bg-[#0B1120] border border-[#E5E5E5] dark:border-[#1E293B]">
-                  <h4 className="font-serif italic font-bold text-sm text-[#0A2647] dark:text-[#38BDF8] mb-1">
+                <div className="p-4 rounded-lg bg-[#F8F9FA] dark:bg-[#121212] border border-[#E5E5E5] dark:border-[#27272A]">
+                  <h4 className="font-serif italic font-bold text-sm text-[#0A2647] dark:text-amber-400 mb-1">
                     Abstract &amp; System Overview
                   </h4>
-                  <p className="leading-relaxed text-[#4A5568] dark:text-[#94A3B8] font-sans text-xs sm:text-sm">
+                  <p className="leading-relaxed text-[#4A5568] dark:text-[#A1A1AA] font-sans text-xs sm:text-sm">
                     {activeProjectModal.description}
                   </p>
                 </div>
 
                 {/* Team & Supervisor */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="p-4 rounded-lg bg-[#F8F9FA] dark:bg-[#0B1120] border border-[#E5E5E5] dark:border-[#1E293B]">
-                    <span className="text-[10px] font-mono text-[#666] dark:text-[#94A3B8] uppercase tracking-wider block mb-1 font-semibold">Student Engineering Team:</span>
-                    <ul className="space-y-1 text-xs text-[#1A1A1A] dark:text-[#F8FAFC] font-medium">
+                  <div className="p-4 rounded-lg bg-[#F8F9FA] dark:bg-[#121212] border border-[#E5E5E5] dark:border-[#27272A]">
+                    <span className="text-[10px] font-mono text-[#666] dark:text-[#A1A1AA] uppercase tracking-wider block mb-1 font-semibold">Student Engineering Team:</span>
+                    <ul className="space-y-1 text-xs text-[#1A1A1A] dark:text-[#FAFAFA] font-medium">
                       {activeProjectModal.team.map((member, i) => (
                         <li key={i} className="flex items-center gap-1.5">
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#0A2647] dark:bg-[#38BDF8]" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#0A2647] dark:bg-amber-400" />
                           <span>{member}</span>
                         </li>
                       ))}
@@ -277,24 +277,24 @@ export const ProjectsView: React.FC = () => {
                   </div>
 
                   {activeProjectModal.supervisor && (
-                    <div className="p-4 rounded-lg bg-[#F8F9FA] dark:bg-[#0B1120] border border-[#E5E5E5] dark:border-[#1E293B]">
-                      <span className="text-[10px] font-mono text-[#666] dark:text-[#94A3B8] uppercase tracking-wider block mb-1 font-semibold">Faculty Supervisor:</span>
-                      <div className="text-xs font-serif italic font-bold text-[#1A1A1A] dark:text-[#F8FAFC]">{activeProjectModal.supervisor}</div>
-                      <p className="text-[11px] text-[#666] dark:text-[#94A3B8] mt-0.5">Dept. of Computer Engineering, MZU</p>
+                    <div className="p-4 rounded-lg bg-[#F8F9FA] dark:bg-[#121212] border border-[#E5E5E5] dark:border-[#27272A]">
+                      <span className="text-[10px] font-mono text-[#666] dark:text-[#A1A1AA] uppercase tracking-wider block mb-1 font-semibold">Faculty Supervisor:</span>
+                      <div className="text-xs font-serif italic font-bold text-[#1A1A1A] dark:text-[#FAFAFA]">{activeProjectModal.supervisor}</div>
+                      <p className="text-[11px] text-[#666] dark:text-[#A1A1AA] mt-0.5">Dept. of Computer Engineering, MZU</p>
                     </div>
                   )}
                 </div>
 
                 {/* Tech Stack Matrix */}
                 <div>
-                  <span className="text-[10px] font-mono text-[#666] dark:text-[#94A3B8] uppercase tracking-wider block mb-2 font-semibold">
+                  <span className="text-[10px] font-mono text-[#666] dark:text-[#A1A1AA] uppercase tracking-wider block mb-2 font-semibold">
                     Production Tech Stack &amp; Tooling:
                   </span>
                   <div className="flex flex-wrap gap-2">
                     {activeProjectModal.techStack.map((tech, i) => (
                       <span
                         key={i}
-                        className="px-3 py-1 rounded-md bg-[#F8F9FA] dark:bg-[#0B1120] border border-[#E5E5E5] dark:border-[#334155] text-xs font-mono text-[#333] dark:text-[#CBD5E1]"
+                        className="px-3 py-1 rounded-md bg-[#F8F9FA] dark:bg-[#121212] border border-[#E5E5E5] dark:border-[#27272A] text-xs font-mono text-[#333] dark:text-[#D4D4D8]"
                       >
                         {tech}
                       </span>
@@ -303,13 +303,13 @@ export const ProjectsView: React.FC = () => {
                 </div>
 
                 {/* Links */}
-                <div className="pt-4 border-t border-[#E5E5E5] dark:border-[#1E293B] flex flex-wrap gap-3">
+                <div className="pt-4 border-t border-[#E5E5E5] dark:border-[#27272A] flex flex-wrap gap-3">
                   {activeProjectModal.githubUrl && (
                     <a
                       href={activeProjectModal.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2 px-4 py-2 rounded-full border border-[#1A1A1A] dark:border-[#334155] bg-white dark:bg-[#1E293B] hover:bg-[#1A1A1A] hover:text-white dark:hover:bg-[#38BDF8] dark:hover:text-[#0B1120] text-[#1A1A1A] dark:text-[#F8FAFC] text-xs font-semibold uppercase tracking-wider transition-colors"
+                      className="flex items-center gap-2 px-4 py-2 rounded-full border border-[#1A1A1A] dark:border-[#27272A] bg-white dark:bg-[#181818] hover:bg-[#1A1A1A] hover:text-white dark:hover:bg-white dark:hover:text-black text-[#1A1A1A] dark:text-[#FAFAFA] text-xs font-semibold uppercase tracking-wider transition-colors"
                     >
                       <Github className="w-4 h-4" />
                       <span>Explore Repository</span>
@@ -320,7 +320,7 @@ export const ProjectsView: React.FC = () => {
                       href={activeProjectModal.liveDemoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#0A2647] dark:bg-[#38BDF8] text-white dark:text-[#0B1120] text-xs font-bold uppercase tracking-wider hover:bg-[#061930] dark:hover:bg-[#7DD3FC] transition-colors shadow-xs"
+                      className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#0A2647] dark:bg-amber-400 text-white dark:text-black text-xs font-bold uppercase tracking-wider hover:bg-[#061930] dark:hover:bg-amber-300 transition-colors shadow-xs"
                     >
                       <Globe className="w-4 h-4" />
                       <span>Launch Live Demo</span>

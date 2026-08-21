@@ -139,27 +139,27 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-      className="py-10 border-t border-[#E5E5E5] dark:border-[#1E293B]"
+      className="py-10 border-t border-[#E5E5E5] dark:border-[#27272A]"
     >
       {/* Section Header */}
       <div className="flex flex-wrap items-end justify-between gap-4 mb-6">
         <div>
           <div className="flex items-center gap-2 mb-1.5">
-            <span className="w-2 h-2 rounded-full bg-[#0A2647] dark:bg-[#38BDF8] animate-pulse" />
-            <span className="text-[10px] uppercase tracking-[0.25em] font-bold text-[#0A2647] dark:text-[#38BDF8] font-mono">
+            <span className="w-2 h-2 rounded-full bg-[#0A2647] dark:bg-amber-400 animate-pulse" />
+            <span className="text-[10px] uppercase tracking-[0.25em] font-bold text-[#0A2647] dark:text-amber-400 font-mono">
               Academic &amp; Institutional Milestones &bull; 2025/2026 Audit
             </span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-serif italic text-[#1A1A1A] dark:text-[#F8FAFC] font-bold tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-serif italic text-[#1A1A1A] dark:text-[#FAFAFA] font-bold tracking-tight">
             Departmental Performance Metrics
           </h2>
-          <p className="text-xs sm:text-sm text-[#4A5568] dark:text-[#94A3B8] mt-1 max-w-2xl font-sans leading-relaxed">
+          <p className="text-xs sm:text-sm text-[#4A5568] dark:text-[#A1A1AA] mt-1 max-w-2xl font-sans leading-relaxed">
             Real-time quantitative verification of student placement velocity, funded research capital, and global enterprise partnerships.
           </p>
         </div>
 
         {/* Quick View Switcher Tabs */}
-        <div className="flex items-center gap-1.5 p-1 bg-[#EAEAEA] dark:bg-[#131E32] rounded-full border border-[#E5E5E5] dark:border-[#1E293B] text-[11px] font-mono">
+        <div className="flex items-center gap-1.5 p-1 bg-[#EAEAEA] dark:bg-[#181818] rounded-full border border-[#E5E5E5] dark:border-[#27272A] text-[11px] font-mono">
           <button
             onClick={() => {
               sound.playClick();
@@ -167,8 +167,8 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
             }}
             className={`px-3 py-1 rounded-full transition-all cursor-pointer font-semibold ${
               activeMetricTab === 'all'
-                ? 'bg-white dark:bg-[#1E293B] text-[#0A2647] dark:text-[#38BDF8] shadow-xs'
-                : 'text-[#666] dark:text-[#94A3B8] hover:text-[#1A1A1A] dark:hover:text-white'
+                ? 'bg-white dark:bg-[#27272A] text-[#0A2647] dark:text-amber-400 shadow-xs'
+                : 'text-[#666] dark:text-[#A1A1AA] hover:text-[#1A1A1A] dark:hover:text-white'
             }`}
           >
             All Metrics
@@ -180,8 +180,8 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
             }}
             className={`px-3 py-1 rounded-full transition-all cursor-pointer font-semibold ${
               activeMetricTab === 'placements'
-                ? 'bg-white dark:bg-[#1E293B] text-[#0A2647] dark:text-[#38BDF8] shadow-xs'
-                : 'text-[#666] dark:text-[#94A3B8] hover:text-[#1A1A1A] dark:hover:text-white'
+                ? 'bg-white dark:bg-[#27272A] text-[#0A2647] dark:text-amber-400 shadow-xs'
+                : 'text-[#666] dark:text-[#A1A1AA] hover:text-[#1A1A1A] dark:hover:text-white'
             }`}
           >
             Placements
@@ -193,8 +193,8 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
             }}
             className={`px-3 py-1 rounded-full transition-all cursor-pointer font-semibold ${
               activeMetricTab === 'grants'
-                ? 'bg-white dark:bg-[#1E293B] text-[#0A2647] dark:text-[#38BDF8] shadow-xs'
-                : 'text-[#666] dark:text-[#94A3B8] hover:text-[#1A1A1A] dark:hover:text-white'
+                ? 'bg-white dark:bg-[#27272A] text-[#0A2647] dark:text-amber-400 shadow-xs'
+                : 'text-[#666] dark:text-[#A1A1AA] hover:text-[#1A1A1A] dark:hover:text-white'
             }`}
           >
             Research
@@ -206,8 +206,8 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
             }}
             className={`px-3 py-1 rounded-full transition-all cursor-pointer font-semibold ${
               activeMetricTab === 'partners'
-                ? 'bg-white dark:bg-[#1E293B] text-[#0A2647] dark:text-[#38BDF8] shadow-xs'
-                : 'text-[#666] dark:text-[#94A3B8] hover:text-[#1A1A1A] dark:hover:text-white'
+                ? 'bg-white dark:bg-[#27272A] text-[#0A2647] dark:text-amber-400 shadow-xs'
+                : 'text-[#666] dark:text-[#A1A1AA] hover:text-[#1A1A1A] dark:hover:text-white'
             }`}
           >
             Partners
@@ -229,26 +229,26 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
                 sound.playClick();
                 onNavigate(metric.targetSection);
               }}
-              className="card-pop group relative p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#131E32] border border-[#E5E5E5] dark:border-[#1E293B] hover:border-[#0A2647]/60 dark:hover:border-[#38BDF8]/60 transition-all flex flex-col justify-between cursor-pointer shadow-xs overflow-hidden"
+              className="card-pop group relative p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#121212] border border-[#E5E5E5] dark:border-[#27272A] hover:border-[#0A2647]/60 dark:hover:border-amber-400/50 transition-all flex flex-col justify-between cursor-pointer shadow-xs overflow-hidden"
             >
               {/* Card top banner with icon and trend badge */}
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <div className="w-10 h-10 rounded-xl bg-[#F8F9FA] dark:bg-[#0B1120] border border-[#E5E5E5] dark:border-[#334155] flex items-center justify-center text-[#0A2647] dark:text-[#38BDF8] group-hover:scale-110 group-hover:bg-[#0A2647] group-hover:text-white dark:group-hover:bg-[#38BDF8] dark:group-hover:text-[#0B1120] transition-all duration-300 shadow-2xs">
+                  <div className="w-10 h-10 rounded-xl bg-[#F8F9FA] dark:bg-[#181818] border border-[#E5E5E5] dark:border-[#333333] flex items-center justify-center text-[#0A2647] dark:text-amber-400 group-hover:scale-110 group-hover:bg-[#0A2647] group-hover:text-white dark:group-hover:bg-amber-400 dark:group-hover:text-black transition-all duration-300 shadow-2xs">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#0A2647]/5 dark:bg-[#38BDF8]/10 text-[#0A2647] dark:text-[#38BDF8] font-mono text-[10px] font-bold border border-[#0A2647]/20 dark:border-[#38BDF8]/30">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#0A2647]/5 dark:bg-amber-400/10 text-[#0A2647] dark:text-amber-400 font-mono text-[10px] font-bold border border-[#0A2647]/20 dark:border-amber-400/30">
                     {metric.trend}
                   </span>
                 </div>
 
-                <span className="text-[11px] font-mono text-[#666] dark:text-[#94A3B8] font-semibold uppercase tracking-wider block mb-1">
+                <span className="text-[11px] font-mono text-[#666] dark:text-[#A1A1AA] font-semibold uppercase tracking-wider block mb-1">
                   {metric.label}
                 </span>
 
                 {/* Animated Counter Display */}
                 <div className="flex items-baseline gap-1 my-1">
-                  <span className="font-serif italic font-bold text-3xl sm:text-4xl text-[#1A1A1A] dark:text-[#F8FAFC] tracking-tight group-hover:text-[#0A2647] dark:group-hover:text-[#38BDF8] transition-colors">
+                  <span className="font-serif italic font-bold text-3xl sm:text-4xl text-[#1A1A1A] dark:text-[#FAFAFA] tracking-tight group-hover:text-[#0A2647] dark:group-hover:text-amber-400 transition-colors">
                     {metric.prefix}
                     <CounterValue 
                       target={metric.value} 
@@ -259,19 +259,19 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
                   </span>
                 </div>
 
-                <div className="text-xs font-semibold text-[#0A2647] dark:text-[#38BDF8] font-mono mb-2">
+                <div className="text-xs font-semibold text-[#0A2647] dark:text-amber-400 font-mono mb-2">
                   {metric.highlightText}
                 </div>
 
-                <p className="text-xs text-[#555] dark:text-[#94A3B8] leading-relaxed font-sans line-clamp-3">
+                <p className="text-xs text-[#555] dark:text-[#A1A1AA] leading-relaxed font-sans line-clamp-3">
                   {metric.description}
                 </p>
               </div>
 
               {/* Card Footer Link */}
-              <div className="mt-4 pt-3 border-t border-[#E5E5E5] dark:border-[#1E293B] flex items-center justify-between text-xs font-mono">
-                <span className="text-[10px] text-[#888] dark:text-[#64748B]">Click for Matrix</span>
-                <span className="text-[#0A2647] dark:text-[#38BDF8] font-semibold flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+              <div className="mt-4 pt-3 border-t border-[#E5E5E5] dark:border-[#27272A] flex items-center justify-between text-xs font-mono">
+                <span className="text-[10px] text-[#888] dark:text-[#71717A]">Click for Matrix</span>
+                <span className="text-[#0A2647] dark:text-amber-400 font-semibold flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
                   <span>Explore</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </span>
@@ -282,16 +282,16 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
       </div>
 
       {/* Summary Pedigree Banner */}
-      <div className="mt-6 p-4 sm:p-5 rounded-2xl bg-[#F8F9FA] dark:bg-[#0B1120] border border-[#E5E5E5] dark:border-[#1E293B] flex flex-wrap items-center justify-between gap-4">
+      <div className="mt-6 p-4 sm:p-5 rounded-2xl bg-[#F8F9FA] dark:bg-[#121212] border border-[#E5E5E5] dark:border-[#27272A] flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-full bg-[#0A2647] dark:bg-[#38BDF8] text-white dark:text-[#0B1120] flex items-center justify-center flex-shrink-0">
+          <div className="w-8 h-8 rounded-full bg-[#0A2647] dark:bg-amber-400 text-white dark:text-black flex items-center justify-center flex-shrink-0">
             <CheckCircle2 className="w-4 h-4" />
           </div>
           <div>
-            <div className="font-serif italic font-bold text-sm text-[#1A1A1A] dark:text-[#F8FAFC]">
+            <div className="font-serif italic font-bold text-sm text-[#1A1A1A] dark:text-[#FAFAFA]">
               Verified Central University Audited Performance &bull; NAAC Grade &quot;A&quot;
             </div>
-            <div className="text-xs text-[#666] dark:text-[#94A3B8] font-sans">
+            <div className="text-xs text-[#666] dark:text-[#A1A1AA] font-sans">
               All statistical metrics certified under the School of Engineering &amp; Technology (SET) annual accreditation.
             </div>
           </div>
@@ -303,17 +303,17 @@ export const DepartmentMetricsSection: React.FC<DepartmentMetricsSectionProps> =
               sound.playClick();
               onNavigate('placements');
             }}
-            className="text-[#0A2647] dark:text-[#38BDF8] font-semibold underline hover:text-[#1A1A1A] dark:hover:text-white cursor-pointer"
+            className="text-[#0A2647] dark:text-amber-400 font-semibold underline hover:text-[#1A1A1A] dark:hover:text-white cursor-pointer"
           >
             Placement Statistics &rarr;
           </button>
-          <span className="text-[#CCC] dark:text-[#475569]">&bull;</span>
+          <span className="text-[#CCC] dark:text-[#52525B]">&bull;</span>
           <button
             onClick={() => {
               sound.playClick();
               onNavigate('academics');
             }}
-            className="text-[#0A2647] dark:text-[#38BDF8] font-semibold underline hover:text-[#1A1A1A] dark:hover:text-white cursor-pointer"
+            className="text-[#0A2647] dark:text-amber-400 font-semibold underline hover:text-[#1A1A1A] dark:hover:text-white cursor-pointer"
           >
             Research Facilities &rarr;
           </button>
