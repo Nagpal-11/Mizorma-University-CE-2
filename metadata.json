@@ -1,0 +1,6 @@
+{
+  "name": "Mizoram University CSE Department",
+  "description": "Showcase, placement brochure, achievements, projects, alumni network, and HR recruitment portal for the Department of Computer Engineering, Mizoram University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
