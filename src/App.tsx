@@ -36,6 +36,8 @@ import { RecruiterDriveModal } from './components/RecruiterDriveModal';
 import { BubbleCursor } from './components/BubbleCursor';
 import { ScrollToTopButton } from './components/ScrollToTopButton';
 import { DepartmentMetricsSection } from './components/DepartmentMetricsSection';
+import { RecruiterTestimonialsCarousel } from './components/RecruiterTestimonialsCarousel';
+import { DepartmentalBuzzSection } from './components/DepartmentalBuzzSection';
 import { sound } from './utils/sound';
 
 export default function App() {
@@ -176,7 +178,18 @@ export default function App() {
                 </div>
               </motion.section>
 
-              {/* Section 2: Featured Student Projects with Pop-out Cards */}
+              {/* Section 2: Recruiter Testimonials Carousel (Geometric Balance) */}
+              <RecruiterTestimonialsCarousel
+                onOpenDriveModal={() => setIsDriveModalOpen(true)}
+                onNavigate={handleNavigate}
+              />
+
+              {/* Section 3: Departmental Buzz & Social Media Feeds Grid */}
+              <DepartmentalBuzzSection
+                onNavigate={handleNavigate}
+              />
+
+              {/* Section 4: Featured Student Projects with Pop-out Cards */}
               <motion.section 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}

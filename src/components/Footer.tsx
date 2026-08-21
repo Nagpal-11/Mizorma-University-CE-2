@@ -140,6 +140,20 @@ export const Footer: React.FC<FooterProps> = ({
                   Visual Campus Gallery
                 </button>
               </li>
+              <li>
+                <button 
+                  onClick={() => {
+                    onNavigate('home');
+                    setTimeout(() => {
+                      document.getElementById('departmental-buzz')?.scrollIntoView({ behavior: 'smooth' });
+                    }, 100);
+                  }} 
+                  className="hover:text-[#0A2647] dark:hover:text-[#38BDF8] hover:underline cursor-pointer transition-colors flex items-center gap-1"
+                >
+                  <span>Departmental Buzz</span>
+                  <span className="w-1.5 h-1.5 rounded-full bg-rose-500 animate-pulse" />
+                </button>
+              </li>
             </ul>
           </div>
 

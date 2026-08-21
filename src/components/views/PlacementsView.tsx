@@ -39,6 +39,7 @@ import {
 import { sound } from '../../utils/sound';
 import { AnimatedCounter } from '../AnimatedCounter';
 import { downloadBrochurePDF } from '../../utils/brochureDownload';
+import { RecruiterTestimonialsCarousel } from '../RecruiterTestimonialsCarousel';
 
 interface PlacementsViewProps {
   initialSubpage?: string;
@@ -546,6 +547,11 @@ export const PlacementsView: React.FC<PlacementsViewProps> = ({
               </div>
             ))}
           </div>
+
+          {/* Recruiter Testimonials Carousel */}
+          <RecruiterTestimonialsCarousel
+            onOpenDriveModal={onOpenDriveModal}
+          />
         </motion.div>
       )}
 

@@ -90,6 +90,15 @@ class SoundManager {
     }
   }
 
+  public playPop() {
+    if (this.isMuted) return;
+    try {
+      this.playTone(600, 0.06, 'sine', 0.04);
+    } catch {
+      // Ignore
+    }
+  }
+
   public playSuccess() {
     if (this.isMuted) return;
     try {

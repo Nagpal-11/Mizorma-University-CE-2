@@ -103,6 +103,23 @@ export interface RecruiterPartner {
   hiringSince: string;
 }
 
+export interface RecruiterTestimonial {
+  id: string;
+  recruiterName: string;
+  designation: string;
+  company: string;
+  companyTier: 'Tier-1 Product' | 'Global IT & Consulting' | 'Enterprise Tech' | 'R&D / PSU';
+  companyLogo?: string;
+  avatar: string;
+  batchHired: string;
+  rolesHired: string[];
+  feedback: string;
+  keyStrength: string;
+  rating: number;
+  location: string;
+  verifiedPartner: boolean;
+}
+
 export interface GalleryItem {
   id: string;
   title: string;
@@ -123,4 +140,27 @@ export interface RecruiterDriveInquiry {
   preferredMode: 'Virtual' | 'On-Campus (Aizawl)' | 'Hybrid';
   targetBatch: string[];
   additionalNotes?: string;
+}
+
+export interface DepartmentBuzzPost {
+  id: string;
+  platform: 'linkedin' | 'x' | 'instagram' | 'youtube';
+  authorName: string;
+  authorHandle: string;
+  authorAvatar: string;
+  authorRole: string;
+  verified: boolean;
+  timeAgo: string;
+  date: string;
+  content: string;
+  hashtags: string[];
+  image?: string;
+  badge?: string;
+  stats: {
+    likes: number;
+    comments: number;
+    shares: number;
+  };
+  linkUrl?: string;
+  targetSection?: PageSection;
 }
